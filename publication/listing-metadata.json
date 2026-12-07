@@ -1,0 +1,20 @@
+{
+  "productName": "ENCY Geometry Inspector",
+  "packageId": "ENCY.Geometry.Inspector",
+  "version": "0.1.0-preview.22",
+  "binaryVersion": "0.1.0-preview.22",
+  "language": "en",
+  "shortDescription": "Compact 3D measurements for ENCY, with selection counts, distances, angles and integrated Vertex Hunter.",
+  "publisher": "Evgeniy Ivakhnik - ENCY Team",
+  "supportContact": "https://github.com/evgen-ency-sup/ENCY-Geometry-Inspector/issues",
+  "encyFeedbackForm": "https://encycam.com/contacts/",
+  "repositoryUrl": "https://github.com/evgen-ency-sup/ENCY-Geometry-Inspector",
+  "storeCardUrl": "https://apps.encycam.com/extension/ency-geometry-inspector",
+  "publicationChannel": "ENCY Extension Store",
+  "status": "SUBMITTED",
+  "requiresRestart": true,
+  "distributionTerms": null,
+  "submittedAt": "2026-11-18T11:23:42.825500Z",
+  "publisherCabinetUrl": "https://apps.encycam.com/account/published",
+  "liveVersionAtSubmissionCheck": "0.1.0-preview.11"
+}

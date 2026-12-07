@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-11-19T21:16:06+05:00",
+  "publishedAt": "2026-12-07",
+  "productName": "ENCY Geometry Inspector",
+  "packageId": "ENCY.Geometry.Inspector",
+  "version": "0.2.1",
+  "release": "Release 04",
+  "sdk": "camapi/3.0.19",
+  "sdkStamp": "license:461803",
+  "dextSha256": "28f621151cf9a73df119bff0c7c283317dac4d329e89789a6542ebd08154566b",
+  "dllSha256": "d64df87030fd1bd626d732b09e46a34deea1924d80b4fb174a57e6d7c7bcf7f6",
+  "settingsSha256": "12dd05d5d0f6427c3d03a78c11e3af43d965331834a356be21ae8e8c2ea2e411",
+  "payloadEntries": [
+    "Caliper.dll",
+    "Caliper.settings.json"
+  ],
+  "zipCrcVerified": true,
+  "registrationUnchanged": true,
+  "buildErrors": 0,
+  "acceptance": "Preview accepted in ENCY 3 Prime: R1.400 mm on the reference face; packaged DLL readout checks passed",
+  "storeSubmissionState": "not submitted with this repository update; see publication/ for the 0.1.0-preview.22 Store record",
+  "otherLicensesVerified": false
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Caliper",
+  "packageId": "ENCY.Geometry.Inspector",
+  "publicName": "ENCY Geometry Inspector",
+  "version": "0.2.1",
+  "language": "en",
+  "sdkVersion": "3.0.19",
+  "targetFramework": "net10.0-windows",
+  "entryPoints": [
+    "Caliper.Global",
+    "Caliper.Utility.TogglePanel"
+  ],
+  "unloadMode": "umBeforeProgramFinalization",
+  "settingsDirectory": "%APPDATA%\\ENCY SOFTWARE\\Caliper",
+  "hunterIntegrated": true,
+  "hunterRadiusLogicalUnits": {
+    "min": 4,
+    "max": 8
+  },
+  "selectionPolicy": "full selection count; pairs measured when supported; 3+ count only",
+  "vertexToCylinderAxis": "shortest distance to the infinite axis",
+  "surfaceAreaEnabled": false,
+  "aggregateLengthEnabled": false,
+  "updateRequiresRestart": true,
+  "circularEdgeArcReadout": "radius and diameter for supported circular edges and arcs",
+  "filletRadiusReadout": "supported toroidal and corner fillets; approximate values marked; construction radius from a single linked CAD fillet operation"
+}

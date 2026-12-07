@@ -1,0 +1,10 @@
+{
+  "name": "ENCY Geometry Inspector",
+  "description": "Geometry measurements and selection count in the ENCY viewport.",
+  "module_path": "${extensionJsonFolder}\\Caliper.dll",
+  "unload_mode": "umBeforeProgramFinalization",
+  "extensions": [
+    { "Global": { "name": "ENCY Geometry Inspector", "id": "Caliper.Global" } },
+    { "utility": { "name": "ENCY Geometry Inspector", "caption": "ENCY Geometry Inspector", "id": "Caliper.Utility.TogglePanel" } }
+  ]
+}
