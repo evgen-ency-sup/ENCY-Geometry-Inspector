@@ -1,12 +1,13 @@
-# ENCY Geometry Inspector - 0.2.1 (Release 04)
+# ENCY Geometry Inspector - 0.3.0 (Release 05)
 
-Install `Caliper.dext` over the previous version through ENCY 3's Extension Manager, then restart ENCY. Vertex Hunter is included.
+Requires ENCY 3.4.1 or later. Install `Caliper.dext` over the previous version through ENCY 3's Extension Manager, then restart ENCY. Vertex Hunter is included.
 
-- Shows radii for more supported fillet faces, including rounded surfaces in imported models. `≈` marks an estimated radius.
-- If the face can be linked to exactly one CAD fillet operation, the inspector shows its parameter as **Construction radius** when the measured radius is unavailable.
-- Speeds up selection on large models by reusing geometry traversal data.
-- Includes 0.2.0: radius and diameter of supported circular edges and arcs, toroidal and corner fillet radii, and light-theme panel corners.
+- **Crossing holes.** Two cylindrical axes that are neither parallel nor intersecting now show the minimum angle between them and the shortest offset, for example `90.0°` with `Min Angle · offset 0.250 mm`. Before, the panel showed the count only.
+- **Hole radius on the first click.** Cylindrical holes in imported models show their radius on the first click; before, some of them needed a second selection.
+- **Torus and sphere radii** are read directly from ENCY's face geometry. Exact results carry no `≈` mark.
+- **Vertex Hunter on larger parts:** up to 20,000 vertices and 100,000 model objects (before, it switched off above 2,048 vertices). It also scans the model fewer times per click, which shortens the delay on large models.
+- Corner fillets and **Construction radius** work as in 0.2.1.
 
-The accepted preview showed `R1.400 mm` on the reference face in ENCY 3 Prime. The DLL from this package passed the readout checks. The package carries the build machine's license stamp; compatibility with other licenses has not been verified.
+Checked by hand in ENCY 3.4.1 on an imported STEP part with about 6,000 model objects: hole radii on the first click, crossing-hole angles and offsets, and Vertex Hunter on parts with 2,111 and 5,980 vertices. The package carries the build machine's license stamp; compatibility with other licenses has not been verified.
 
 Feedback: [GitHub Issues](https://github.com/evgen-ency-sup/ENCY-Geometry-Inspector/issues) or the [ENCY contact form](https://encycam.com/contacts/).

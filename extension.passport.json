@@ -2,9 +2,10 @@
   "id": "Caliper",
   "packageId": "ENCY.Geometry.Inspector",
   "publicName": "ENCY Geometry Inspector",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "language": "en",
-  "sdkVersion": "3.0.19",
+  "sdkVersion": "3.0.23",
+  "minimumEncy": "3.4.1",
   "targetFramework": "net10.0-windows",
   "entryPoints": [
     "Caliper.Global",
@@ -17,11 +18,17 @@
     "min": 4,
     "max": 8
   },
+  "hunterLimits": {
+    "vertices": 20000,
+    "modelObjects": 100000
+  },
   "selectionPolicy": "full selection count; pairs measured when supported; 3+ count only",
   "vertexToCylinderAxis": "shortest distance to the infinite axis",
+  "crossingAxesReadout": "minimum angle and shortest offset for nonparallel cylinder axes that do not intersect",
   "surfaceAreaEnabled": false,
   "aggregateLengthEnabled": false,
   "updateRequiresRestart": true,
   "circularEdgeArcReadout": "radius and diameter for supported circular edges and arcs",
-  "filletRadiusReadout": "supported toroidal and corner fillets; approximate values marked; construction radius from a single linked CAD fillet operation"
+  "cylindricalFaceReadout": "radius and diameter; imported spline cylinders are recognized by ENCY before reading",
+  "filletRadiusReadout": "torus and sphere radii from the ENCY face API; supported corner fillets with approximate values marked; construction radius from a single linked CAD fillet operation"
 }

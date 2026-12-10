@@ -1,14 +1,16 @@
 {
-  "checkedAt": "2026-11-19T21:16:06+05:00",
-  "publishedAt": "2026-12-07",
+  "checkedAt": "2026-12-10",
+  "publishedAt": "2026-12-10",
   "productName": "ENCY Geometry Inspector",
   "packageId": "ENCY.Geometry.Inspector",
-  "version": "0.2.1",
-  "release": "Release 04",
-  "sdk": "camapi/3.0.19",
+  "version": "0.3.0",
+  "release": "Release 05",
+  "sdk": "camapi/3.0.23",
   "sdkStamp": "license:461803",
-  "dextSha256": "28f621151cf9a73df119bff0c7c283317dac4d329e89789a6542ebd08154566b",
-  "dllSha256": "d64df87030fd1bd626d732b09e46a34deea1924d80b4fb174a57e6d7c7bcf7f6",
+  "minimumEncy": "3.4.1",
+  "buildId": "301357fcc38e4dfea362368eca2b4b2d",
+  "dextSha256": "69bc042c6a6957b52daeb8186493a4eb737b0ae8af34cab17ede7b7c73997e2f",
+  "dllSha256": "b366a87f20f7c81b27c0dddabb54288d242fae192ddf2cfac0db0af4ade56a27",
   "settingsSha256": "12dd05d5d0f6427c3d03a78c11e3af43d965331834a356be21ae8e8c2ea2e411",
   "payloadEntries": [
     "Caliper.dll",
@@ -17,7 +19,7 @@
   "zipCrcVerified": true,
   "registrationUnchanged": true,
   "buildErrors": 0,
-  "acceptance": "Preview accepted in ENCY 3 Prime: R1.400 mm on the reference face; packaged DLL readout checks passed",
+  "acceptance": "Release candidate checked by hand in ENCY 3.4.1 on an imported STEP part: hole radii on the first click, crossing-axis angles and offsets, Vertex Hunter on parts with 2,111 and 5,980 vertices; the release build differs only in its version number",
   "storeSubmissionState": "not submitted with this repository update; see publication/ for the 0.1.0-preview.22 Store record",
   "otherLicensesVerified": false
 }

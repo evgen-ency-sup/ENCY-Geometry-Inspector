@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.3.0 - Release 05
+
+Minimum angle and shortest offset for crossing cylindrical axes; hole radii on the first click in imported models; torus and sphere radii read directly from ENCY's face geometry; Vertex Hunter on parts with up to 20,000 vertices and with fewer model scans per click. Requires ENCY 3.4.1 or later. See [Release notes](RELEASE_NOTES.md).
+
 ## 0.2.1 - Release 04
 
-Radii for more supported fillet faces, including rounded surfaces in imported models; **Construction radius** from a single linked CAD fillet operation when the measured radius is unavailable; faster selection on large models. See [Release notes](RELEASE_NOTES.md).
+Radii for more supported fillet faces, including rounded surfaces in imported models; **Construction radius** from a single linked CAD fillet operation when the measured radius is unavailable; faster selection on large models.
 
 ## 0.2.0 - Release 03
 
